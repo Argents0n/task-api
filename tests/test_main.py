@@ -1,8 +1,6 @@
 from httpx import ASGITransport, AsyncClient
 import pytest
 
-from main import app
-
 
 async def test_health(client):
     response = await client.get('/health')
